@@ -1,5 +1,7 @@
+import java.util.*;
+
 class Solution {
-    public ListNode deleteDuplicates(ListNode head) {
+    public ListNode RemoveDuplicatesFromSortedList(ListNode head) {
         ListNode current = head;
 
         while (current != null && current.next != null) {
